@@ -59,6 +59,8 @@ class AdminPanelProvider extends PanelProvider
             ])
             ->authMiddleware([
                 Authenticate::class,
-            ])->brandName('Lavon');
+            ])->brandName('Lavon')
+            ->brandLogo(asset('storage/lavon.png'))
+            ->brandLogoHeight('2rem');
     }
 }
