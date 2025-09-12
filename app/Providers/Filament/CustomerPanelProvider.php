@@ -62,6 +62,6 @@ class CustomerPanelProvider extends PanelProvider
                 Authenticate::class,
             ])->brandName('Lavon')
             ->brandLogo(asset('storage/lavon.png'))
-            ->brandLogoHeight('56px');
+            ->brandLogoHeight('98px');
     }
 }

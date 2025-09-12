@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('payments', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('customer_id')->constrained('customers')->cascadeOnDelete();
+            // $table->foreignId('customer_id')->constrained('customers')->cascadeOnDelete();
             $table->string('cluster')->nullable();
             $table->string('type')->nullable();
             $table->string('amount')->nullable();
@@ -21,6 +21,7 @@ return new class extends Migration
             $table->string('total_amount')->nullable();
             $table->string('status')->nullable();
             $table->string('photo')->nullable();
+            $table->string('method')->nullable();
             $table->timestamps();
         });
     }

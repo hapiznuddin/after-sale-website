@@ -5,7 +5,7 @@
                 <img src="{{ asset('storage/cs.png') }}" width="44" style="display:block;" />
                 <p style="text-align: center; font-weight: bold; margin: 0;">Customer Service</p>
             </div>
-            <a href="#" target="_blank" >
+            <a href="https://wa.me/6287890193694/?text=Saya%20ingin%20menghubungi%20Customer%20Service" target="_blank" >
                 <button style="padding: 6px 12px; border: none; background: #2563eb; color: white; border-radius: 6px; cursor: pointer;">
                     Hubungi Customer Service
                 </button>
